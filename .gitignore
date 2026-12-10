@@ -1,0 +1,19 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Dataset
+Data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+
